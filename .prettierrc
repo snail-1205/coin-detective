@@ -1,0 +1,8 @@
+{
+    "semi": true,
+    "singleQuote": false,
+    "tabWidth": 4,
+    "printWidth": 200,
+    "plugins": ["prettier-plugin-svelte"],
+    "svelteSortOrder": "options-scripts-markup-styles"
+}
